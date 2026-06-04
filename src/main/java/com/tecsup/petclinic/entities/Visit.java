@@ -29,6 +29,6 @@ public class Visit {
 
 	@ManyToOne(fetch = FetchType.LAZY)
 	@JoinColumn(name = "pet_id")
-	//@ToString.Exclude
+	@ToString.Exclude
 	private Pet pet;
 }
